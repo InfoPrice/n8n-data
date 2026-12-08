@@ -13,10 +13,10 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Check out branch
-        uses: actions/checkout@v3
+        uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
 
       - name: Validate PR title
         id: validate_pr_title
-        uses: ivov/validate-n8n-pull-request-title@v1
+        uses: ivov/validate-n8n-pull-request-title@8e7920a59a3edfee94167400a211d6c57dbd4860 # v1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
